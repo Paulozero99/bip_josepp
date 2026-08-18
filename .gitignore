@@ -1,0 +1,13 @@
+node_modules/
+uploads/documentos/*
+uploads/imagens/*
+uploads/audios/*
+uploads/videos/*
+uploads/fotos_agentes/*
+!uploads/documentos/.gitkeep
+!uploads/imagens/.gitkeep
+!uploads/audios/.gitkeep
+!uploads/videos/.gitkeep
+!uploads/fotos_agentes/.gitkeep
+.env
+*.log

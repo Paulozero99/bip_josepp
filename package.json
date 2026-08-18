@@ -1,0 +1,23 @@
+{
+  "name": "branch-intelligence-portal",
+  "version": "2.0.0",
+  "description": "B.I.P. - Branch Intelligence Portal - Portal interno ficticio para RPG",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node backend/db/runSeed.js",
+    "migrar-uploads": "node backend/db/migrarUploadsParaSupabase.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.12.0"
+  }
+}
